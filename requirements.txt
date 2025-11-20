@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-openai
+langchain-core
+langchain-tavily
+langchain-chroma
+langchain-text-splitters
+langgraph
+python-dotenv
+beautifulsoup4
+black
+isort
