@@ -3,10 +3,14 @@ langchain-community
 langchain-openai
 langchain-core
 langchain-tavily
-langchain-chroma
+langchain-pinecone
 langchain-text-splitters
 langgraph
 python-dotenv
 beautifulsoup4
 black
 isort
+fastapi[standard]
+uvicorn
+pypdf
+pinecone-client
